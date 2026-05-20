@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reaction Test by Neil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="metrics">
+        <div class="metrics-grid">
+            <div class="metric-item">Hz: <span id="hz">-</span></div>
+            <div class="metric-item">FPS: <span id="fps">-</span></div>
+            <div class="metric-item">Jitter: <span id="jitter">-</span>ms</div>
+            <div class="metric-item">Best: <span id="best">-</span>ms</div>
+            <div class="metric-item">Min: <span id="session-min">-</span>ms</div>
+            <div class="metric-item">Max: <span id="session-max">-</span>ms</div>
+            <div class="metric-item">Round: <span id="round-count">0</span>/5</div>
+        </div>
+    </div>
+    <div id="menu-screen">
+        <div class="menu-content">
+            <h1 class="title">REACTION TEST</h1>
+            <p class="subtitle">BY NEIL</p>
+            <div class="menu-buttons">
+                <button id="main-start-btn">START TEST</button>
+                <button id="stats-btn">STATS</button>
+            </div>
+        </div>
+    </div>
+    <div id="stats-screen" class="hidden">
+        <div class="stats-content">
+            <h2 class="title-small">PERFORMANCE</h2>
+            <div class="stats-extra-metrics">
+                <div class="extra-metric">Current RP: <span id="lifetime-avg">-</span></div>
+                <div class="extra-metric">Total Tests: <span id="total-tests">-</span></div>
+                <div class="extra-metric">Overall Rank: <div class="rank-badge"><img id="overall-rank-icon" src="" class="hidden"><span id="overall-rank">-</span></div></div>
+            </div>
+            <div class="chart-container">
+                <canvas id="performanceChart"></canvas>
+            </div>
+            <button id="stats-back-btn">BACK</button>
+        </div>
+    </div>
+    <div id="game-area" class="hidden">
+        <button id="back-to-menu-btn">MENU</button>
+        <div id="message">Click to Start</div>
+        <div id="sub-message">5 rounds to average</div>
+        <div id="result-rank-display" class="hidden">
+            <img id="current-rank-icon" src="" alt="rank icon">
+            <div class="rank-text">Rank: <span id="current-rank">-</span></div>
+            <div id="rp-change-display" class="rp-change"></div>
+        </div>
+        <div id="results" class="hidden"></div>
+        <div id="session-chart-container" class="session-chart-container hidden">
+            <canvas id="sessionChart"></canvas>
+        </div>
+        <button id="restart-btn" class="hidden">Restart Test</button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>
